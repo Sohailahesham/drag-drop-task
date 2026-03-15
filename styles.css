@@ -1,0 +1,161 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(
+    to right,
+    rgb(79, 122, 192),
+    rgb(80, 83, 164),
+    rgb(172, 109, 220)
+  );
+}
+h1 {
+  text-align: center;
+  color: aliceblue;
+}
+.container {
+  display: flex;
+}
+
+.card {
+  width: 300px;
+  background-color: aliceblue;
+  border-radius: 10px;
+  margin: 10px;
+  padding-inline: 15px;
+  vertical-align: top;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+.card h3,
+.card h4 {
+  display: inline-block;
+  width: 85%;
+}
+.card .cardTitle span {
+  padding: 3px;
+  display: inline-block;
+  width: 8%;
+  color: aliceblue;
+  background-color: orange;
+  text-align: center;
+  border-radius: 50%;
+}
+input {
+  width: 72%;
+  height: 30px;
+  border: 1px lightblue solid;
+  border-radius: 5px;
+  padding-left: 10px;
+}
+#addBtn {
+  cursor: pointer;
+  height: 35px;
+  width: 20%;
+  border: none;
+  background-color: orange;
+  color: aliceblue;
+  border-radius: 5px;
+  transition: all 0.3s;
+}
+#addBtn:hover {
+  background-color: rgb(255, 140, 0);
+}
+.noTasks {
+  color: grey;
+  font-size: small;
+  margin: 50px auto;
+  text-align: center;
+  padding: 10px;
+}
+.cardTitle {
+  border-bottom: 1px solid rgb(239, 236, 236);
+  margin-bottom: 14px;
+}
+
+.create-btn {
+  width: 100%;
+  background: linear-gradient(
+    to right,
+    rgb(79, 122, 192),
+    rgb(80, 83, 164),
+    rgb(172, 109, 220)
+  );
+}
+
+#board {
+  flex: 1;
+  height: max-content;
+  display: flex;
+  display: flex;
+  /* height: max-content; */
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.team-card .cardTitle span {
+  background-color: rgb(12, 95, 212);
+}
+
+.tasks {
+  flex: 1;
+  width: 90%;
+  transition: all 0.3s;
+  min-height: 200px;
+  margin: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.task {
+  border-radius: 5px;
+  min-height: 50px;
+  width: 95%;
+  box-shadow: 1px 2px 3px lightblue;
+  margin-bottom: 10px;
+  background-color: white;
+  cursor: grabbing;
+  padding: 5px;
+}
+.task p {
+  display: inline-block;
+  padding-left: 20px;
+}
+.delete {
+  background-color: rgb(227, 85, 85);
+  float: right;
+  margin: 12px;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.5s;
+  color: white;
+  text-align: center;
+  padding: 2px;
+}
+.delete:hover {
+  background-color: red;
+}
+
+.error {
+  border: 1px red solid;
+}
+
+#error-span {
+  color: red;
+  font-size: small;
+  background: none;
+  width: 100%;
+  text-align: left;
+  display: none;
+}
+
+select {
+  display: block;
+  width: 95%;
+  /* height: 30px; */
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  margin: 5px;
+  padding: 8px;
+}

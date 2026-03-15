@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gira - Task Management</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>ITI Task Management</h1>
+    <section class="container">
+      <aside class="card aside-card">
+        <div class="cardTitle">
+          <h3>📋 Tasks Board</h3>
+          <span class="counter">0</span>
+        </div>
+        <form>
+          <input type="text" placeholder="Add a task.." id="taskInput" />
+          <button id="addBtn">Add</button>
+          <span id="error-span">Please Enter a task first</span>
+        </form>
+        <div class="tasks">
+          <p class="noTasks">No Tasks yet Add Task Here</p>
+        </div>
+      </aside>
+      <div id="board">
+        
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
